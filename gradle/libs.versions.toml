@@ -1,0 +1,19 @@
+[versions]
+kotlin = "2.4.21"
+junit = "5.14.4"
+
+[libraries]
+assertk = { module = "com.willowtreeapps.assertk:assertk", version = "0.28.1" }
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+testkit-support = { module = "com.autonomousapps:gradle-testkit-support", version = "0.31" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-engine = { module = "org.junit.jupiter:junit-jupiter-engine" }
+junit-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+dependency-analysis = { id = "com.autonomousapps.dependency-analysis", version = "3.21.0" }
+dokka = { id = "org.jetbrains.dokka", version = "2.3.1" }
+testkit = { id = "com.autonomousapps.testkit", version = "0.21" }
+maven-publish = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
