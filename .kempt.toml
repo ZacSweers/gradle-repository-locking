@@ -1,0 +1,5 @@
+[ktfmt]
+version = "0.65.1"
+
+[hook]
+mode = "format"
